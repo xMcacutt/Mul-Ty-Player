@@ -1,7 +1,9 @@
 All Rights Reserved
+
+Contributions by authors remain the property of those authors.
 No permission is granted to use, copy, modify, or distribute this software, in whole or in part, without prior written permission from the copyright holder.
 
-Copyright (c) 2024-2026 Matthew Cacutt
+Copyright (c) 2024-2026 Matthew Cacutt, and contributors.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
